@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History - Shenyang</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background: #fff; color: #333; }
+.page { max-width: 800px; margin: 0 auto; }
+.top-bar { background: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+.logo { font-size: 24px; color: #006644; font-weight: 500; border-bottom: 2px solid #006644; cursor:pointer; }
+.nav { display: flex; gap: 10px; }
+.nav a { text-decoration: none; color: #006644; font-size: 14px; padding: 4px 8px; border-radius: 3px; cursor:pointer; }
+.nav a.active { background: #e6f9cc; color: #006644; }
+.content { background: linear-gradient(to bottom, #e6f9cc, #f9fbe7); padding: 20px; }
+.footer { background: #fff; padding: 30px 20px; border-top: 1px solid #eee; }
+.footer-logo { font-size: 26px; color: #006644; margin-bottom: 15px; }
+.footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 25px; }
+.about-title { font-size: 20px; margin-bottom: 15px; }
+.social { display: flex; gap: 12px; margin-bottom: 25px; }
+.social a { width: 36px; height: 36px; background: #eee; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #333; font-size:16px; text-decoration: none; }
+.copyright { text-align: center; font-size: 12px; color: #888; margin-bottom: 6px; }
+.footer-email { text-align: center; font-size: 13px; color: #006644; }
+.back-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background: #006644; color: white; border-radius: 50%; border: none; font-size: 20px; cursor: pointer; }
+.header-banner {
+  width: 100%; height: 220px;
+  background: linear-gradient(rgba(0,102,68,0.7),rgba(0,102,68,0.7)), url('https://picsum.photos/id/1031/1920/1080');
+  background-size: cover;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; color: white;
+}
+.timeline-item { margin:20px; background:rgba(255,255,255,0.5); border-radius:8px; overflow:hidden; }
+.timeline-item img { width:100%; height:280px; object-fit:cover; }
+.timeline-content { padding:25px; }
+.tag { display:inline-block; background:#006644; color:white; padding:5px 12px; border-radius:20px; font-size:12px; margin-bottom:15px; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="top-bar">
+  <div class="logo" onclick="location.href='index.html'">Shenyang</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="history.html" class="active">History</a>
+    <a href="cuisine.html">Cuisine</a>
+    <a href="attractions.html">Attractions</a>
+  </div>
+</div>
+<div class="content">
+<div class="header-banner">
+<h1>History of Shenyang</h1>
+<p>From Ancient Settlement to Modern Metropolis</p>
+</div>
+<div class="timeline-item">
+<img src="https://picsum.photos/id/164/1000/600">
+<div class="timeline-content">
+<span class="tag">Ancient Times</span>
+<h3>Early Settlements</h3>
+<p>Shenyang's history dates back over 7,000 years.</p>
+</div>
+</div>
+<div class="timeline-item">
+<img src="https://picsum.photos/id/164/1000/600">
+<div class="timeline-content">
+<span class="tag">Liao & Jin Era</span>
+<h3>Medieval History</h3>
+<p>During the Liao and Jin Dynasties, the area was formally established.</p>
+</div>
+</div>
+<div class="timeline-item">
+<img src="https://picsum.photos/id/164/1000/600">
+<div class="timeline-content">
+<span class="tag">1625 AD</span>
+<h3>Qing Dynasty Founding</h3>
+<p>Nurhaci moved his capital to Shenyang and built the Imperial Palace.</p>
+</div>
+</div>
+<div class="timeline-item">
+<img src="https://picsum.photos/id/146/1000/600">
+<div class="timeline-content">
+<span class="tag">20th Century</span>
+<h3>Industrial Revolution</h3>
+<p>Shenyang became known as the "Eastern Ruhr".</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<div class="footer-logo">Shenyang</div>
+<div class="footer-desc">Shenyang is a beautiful historical city in Liaoning Province, China.</div>
+<div class="about-title">About</div>
+<div class="social">
+<a href="#">💬</a><a href="#">📷</a><a href="#">🐧</a>
+</div>
+<div class="copyright">Copyright © 2025 All Rights Reserved</div>
+<div class="footer-email">I25033472@student.newinti.edu.my</div>
+</div>
+<button class="back-top" onclick="window.scrollTo(0,0)">↑</button>
+</div>
+</body>
+</html>

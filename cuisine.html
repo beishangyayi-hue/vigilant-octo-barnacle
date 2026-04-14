@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuisine - Shenyang</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background: #fff; color: #333; }
+.page { max-width: 800px; margin: 0 auto; }
+.top-bar { background: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+.logo { font-size: 24px; color: #006644; font-weight: 500; border-bottom: 2px solid #006644; cursor:pointer; }
+.nav { display: flex; gap: 10px; }
+.nav a { text-decoration: none; color: #006644; font-size: 14px; padding: 4px 8px; border-radius: 3px; cursor:pointer; }
+.nav a.active { background: #e6f9cc; color: #006644; }
+.content { background: linear-gradient(to bottom, #e6f9cc, #f9fbe7); padding: 20px; }
+.footer { background: #fff; padding: 30px 20px; border-top: 1px solid #eee; }
+.footer-logo { font-size: 26px; color: #006644; margin-bottom: 15px; }
+.footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 25px; }
+.about-title { font-size: 20px; margin-bottom: 15px; }
+.social { display: flex; gap: 12px; margin-bottom: 25px; }
+.social a { width: 36px; height: 36px; background: #eee; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #333; font-size:16px; text-decoration: none; }
+.copyright { text-align: center; font-size: 12px; color: #888; margin-bottom: 6px; }
+.footer-email { text-align: center; font-size: 13px; color: #006644; }
+.back-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background: #006644; color: white; border-radius: 50%; border: none; font-size: 20px; cursor: pointer; }
+.header-banner {
+  width: 100%; height: 220px;
+  background: linear-gradient(rgba(0,102,68,0.7),rgba(0,102,68,0.7)), url('https://picsum.photos/id/292/1920/1080');
+  background-size: cover;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; color: white;
+}
+.food-item { margin:20px; background:rgba(255,255,255,0.5); border-radius:8px; overflow:hidden; }
+.food-item img { width:100%; height:280px; object-fit:cover; }
+.food-content { padding:25px; }
+.tag { display:inline-block; background:#006644; color:white; padding:5px 12px; border-radius:20px; font-size:12px; margin-bottom:15px; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="top-bar">
+  <div class="logo" onclick="location.href='index.html'">Shenyang</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="history.html">History</a>
+    <a href="cuisine.html" class="active">Cuisine</a>
+    <a href="attractions.html">Attractions</a>
+  </div>
+</div>
+<div class="content">
+<div class="header-banner">
+<h1>Shenyang Cuisine</h1>
+<p>Traditional Northeast Chinese Food Culture</p>
+</div>
+<div class="food-item">
+<img src="https://picsum.photos/id/292/1000/600">
+<div class="food-content">
+<span class="tag">Northeast Classic</span>
+<h3>Northeast Dumplings</h3>
+<p>Dumplings are the most famous food in Northeast China.</p>
+</div>
+</div>
+<div class="food-item">
+<img src="https://picsum.photos/id/42/1000/600">
+<div class="food-content">
+<span class="tag">Local Favorite</span>
+<h3>Braised Pork with Soy Sauce</h3>
+<p>This dish is soft, tender, and full of flavor.</p>
+</div>
+</div>
+<div class="food-item">
+<img src="https://picsum.photos/id/43/1000/600">
+<div class="food-content">
+<span class="tag">Winter Special</span>
+<h3>Northeast Hot Pot</h3>
+<p>Hot pot is very popular in cold winters.</p>
+</div>
+</div>
+<div class="food-item">
+<img src="https://picsum.photos/id/312/1000/600">
+<div class="food-content">
+<span class="tag">Healthy Choice</span>
+<h3>Traditional Porridge with Side Dishes</h3>
+<p>Many locals love to eat light porridge with pickles.</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<div class="footer-logo">Shenyang</div>
+<div class="footer-desc">Shenyang is a beautiful historical city in Liaoning Province, China.</div>
+<div class="about-title">About</div>
+<div class="social">
+<a href="#">💬</a><a href="#">📷</a><a href="#">🐧</a>
+</div>
+<div class="copyright">Copyright © 2025 All Rights Reserved</div>
+<div class="footer-email">I25033472@student.newinti.edu.my</div>
+</div>
+<button class="back-top" onclick="window.scrollTo(0,0)">↑</button>
+</div>
+</body>
+</html>
